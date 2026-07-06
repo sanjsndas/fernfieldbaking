@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fernfield · Privacy Policy</title>
+  <!-- fonts & minimal style (same as main) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #faf7f2;
+      color: #2a241e;
+      font-family: 'Figtree', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.2rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.8rem 0 3rem;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Newsreader', serif;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+    }
+
+    h2 {
+      font-size: 2.1rem;
+      margin: 2.4rem 0 1rem;
+      border-bottom: 2px solid #e6dcd0;
+      padding-bottom: 0.4rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      margin: 1.8rem 0 0.6rem;
+      font-weight: 500;
+      color: #4f3f33;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      color: #2f2a24;
+    }
+
+    a {
+      color: #7b5d48;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted #dacfc3;
+    }
+
+    a:hover {
+      color: #4d3424;
+      border-bottom: 1px solid #7b5d48;
+    }
+
+    /* header / brand */
+    .blog-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.8rem 0 1.2rem;
+      border-bottom: 3px solid #e0d3c5;
+      margin-bottom: 2.4rem;
+    }
+
+    .brand {
+      font-family: 'Newsreader', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      color: #3d2d1f;
+    }
+
+    .brand small {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: #7f6a58;
+      margin-left: 0.6rem;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-links a {
+      border-bottom: none;
+      color: #4d3e30;
+    }
+
+    .nav-links a:hover {
+      color: #9d7a60;
+      border-bottom: 2px solid #b29780;
+    }
+
+    .privacy-hero {
+      background: #efe8df;
+      padding: 2.8rem 2.8rem 2.4rem;
+      border-radius: 40px 12px 40px 12px;
+      margin: 1.2rem 0 2.4rem;
+    }
+
+    .privacy-hero h1 {
+      font-size: 2.6rem;
+      margin-bottom: 0.2rem;
+    }
+    .privacy-hero .sub {
+      font-size: 1.2rem;
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      color: #5b4a3a;
+    }
+
+    .policy-section {
+      background: #fffffffa;
+      border-radius: 28px 8px 28px 8px;
+      padding: 1.8rem 2rem 2.2rem;
+      margin: 1.8rem 0;
+      border: 1px solid #eee7df;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.02);
+    }
+
+    .policy-section h3 {
+      margin-top: 0;
+      font-size: 1.6rem;
+    }
+
+    .policy-section ul {
+      margin-left: 1.8rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .policy-section li {
+      margin-bottom: 0.4rem;
+    }
+
+    .highlight-box {
+      background: #f3ede6;
+      padding: 1.4rem 2rem;
+      border-radius: 30px 6px 30px 6px;
+      margin: 1.8rem 0;
+    }
+
+    .footer {
+      border-top: 3px solid #dacfc3;
+      margin-top: 3.6rem;
+      padding: 2rem 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: #5f5042;
+    }
+
+    .footer a {
+      border-bottom: none;
+      color: #5f4f3d;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.8rem;
+    }
+
+    @media (max-width: 700px) {
+      h1 { font-size: 2.2rem; }
+      .privacy-hero { padding: 1.8rem; }
+      .brand { font-size: 1.5rem; }
+      .nav-links { gap: 1rem; flex-wrap: wrap; }
+      .container { padding: 0.8rem 0.2rem; }
+    }
+
+    .section-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #8d7a68;
+      margin-top: 2.4rem;
+      font-weight: 600;
+    }
+
+    hr {
+      border: none;
+      border-top: 2px dotted #d6c9bb;
+      margin: 2rem 0;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header (identical to main) -->
+  <header class="blog-header">
+    <div class="brand">Fernfield Baking Table <small></small></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </header>
+
+  <!-- privacy hero -->
+  <section class="privacy-hero">
+    <h1>Privacy Policy</h1>
+    <div class="sub">how we handle your data with care</div>
+    <p style="margin-top: 0.8rem; max-width: 700px;">At Fernfield Baking Table, we believe in transparency and simplicity — just like a good sourdough. This policy explains what data we collect, why we collect it, and how we protect it.</p>
+    <p style="font-size: 0.95rem; margin-top: 0.2rem;"><span style="background: #fffcf8; padding: 0.2rem 1.2rem; border-radius: 40px; border: 1px solid #dccfc1;">📅 Last updated: April 2026</span></p>
+  </section>
+
+  <!-- main privacy content -->
+  <div class="policy-section">
+    <h3>🍞 1. What we collect</h3>
+    <p>We collect only the information you choose to share with us. This may include:</p>
+    <ul>
+      <li><strong>Contact details</strong> — name, email address, and any message you send via our contact form.</li>
+      <li><strong>Newsletter subscription</strong> — your email address (only if you opt in).</li>
+      <li><strong>Usage data</strong> — anonymized analytics to help us improve the site (no personal identifiers).</li>
+    </ul>
+    <p>We never collect sensitive data like payment information, and we don’t sell or rent your data to anyone.</p>
+  </div>
+
+  <div class="policy-section">
+    <h3>🥖 2. Why we collect it</h3>
+    <p>We use your data for a few simple purposes:</p>
+    <ul>
+      <li>To respond to your questions, baking dilemmas, or partnership inquiries.</li>
+      <li>To send you our weekly newsletter (if you’ve subscribed) — you can unsubscribe at any time.</li>
+      <li>To understand how our site is used so we can make it better for bakers like you.</li>
+    </ul>
+    <div class="highlight-box">
+      <p style="margin-bottom: 0;"><strong>🔐 Our promise:</strong> We will never share your data with third parties for marketing purposes. Your trust is our flour.</p>
+    </div>
+  </div>
+
+  <div class="policy-section">
+    <h3>🍪 3. Cookies & tracking</h3>
+    <p>We use minimal cookies — only essential ones for site functionality and a small analytics cookie to count visits. We don’t use tracking ads or cross-site tracking.</p>
+    <p>You can manage your cookie preferences at any time. For more details, see our <a href="cookies.html">Cookies Policy</a>.</p>
+  </div>
+
+  <div class="policy-section">
+    <h3>🧂 4. How we protect your data</h3>
+    <p>We take security seriously. All data is stored securely, and we use industry-standard measures to prevent unauthorized access. We retain your data only as long as necessary to fulfill the purposes outlined above, or as required by law.</p>
+    <ul>
+      <li>Contact form messages are stored for 30 days, then deleted.</li>
+      <li>Newsletter subscriber data is stored until you unsubscribe.</li>
+    </ul>
+  </div>
+
+  <div class="policy-section">
+    <h3>📬 5. Your rights</h3>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Access, correct, or delete your personal data at any time.</li>
+      <li>Withdraw consent for marketing communications.</li>
+      <li>Request a copy of the data we hold about you.</li>
+    </ul>
+    <p>To exercise any of these rights, just drop us a line at <a href="mailto:hello@fernfield.baking">hello@fernfield.baking</a> — we’ll respond within 48 hours.</p>
+  </div>
+
+  <div class="policy-section" style="background: #f9f5ef;">
+    <h3>🌾 6. Updates to this policy</h3>
+    <p>We may update this privacy policy occasionally to reflect changes in our practices or for legal reasons. We’ll always post the latest version here, and we’ll notify you via email if the changes are significant.</p>
+    <p style="margin-bottom: 0;"><span style="font-weight: 600;">👉 Effective date:</span> 1 April 2026</p>
+  </div>
+
+  <!-- quick contact note -->
+  <div style="background: #e7ddd0; padding: 1.6rem 2.4rem; border-radius: 60px 12px 60px 12px; margin: 2.8rem 0 2rem;">
+    <p style="margin-bottom: 0; font-weight: 500;">📮 Questions about privacy? We’re here — <a href="contact.html">contact us</a> or email <a href="mailto:hello@fernfield.baking">hello@fernfield.baking</a>.</p>
+  </div>
+
+  <!-- newsletter (same as main) -->
+  <div class="newsletter" style="background: #efe8df; padding: 2.8rem 2.4rem; border-radius: 60px 12px 60px 12px; margin: 3.2rem 0 2rem; display: flex; flex-wrap: wrap; gap: 2rem; align-items: center;">
+    <h2 style="border: none; margin: 0; font-size: 2rem; flex: 1; min-width: 180px;">📬 the fermental</h2>
+    <p style="flex: 1.5; min-width: 180px;">Weekly baking notes, recipe experiments, and grain insights. No fluff.</p>
+    <form style="display: flex; flex-wrap: wrap; gap: 0.6rem; flex: 2;">
+      <input type="email" placeholder="your email address" aria-label="email" style="padding: 0.8rem 1.2rem; border: 1px solid #cbb7a4; border-radius: 60px; background: #fffcf8; font-size: 0.95rem; flex: 2 180px;">
+      <button type="submit" style="background: #3d2d1f; border: none; color: white; padding: 0.8rem 2.2rem; border-radius: 60px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">subscribe</button>
+    </form>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Fernfield Baking Table · built for bakers</div>
+    <div class="footer-links">
+      <a href="#">about</a>
+      <a href="#">colophon</a>
+      <a href="contact.html">contact</a>
+      <a href="#">privacy</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

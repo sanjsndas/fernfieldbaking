@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fernfield Baking Table · artisan recipe journal</title>
+  <!-- fonts & minimal style -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #faf7f2;
+      color: #2a241e;
+      font-family: 'Figtree', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.2rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.8rem 0 3rem;
+    }
+
+    /* unique typography */
+    h1, h2, h3, h4 {
+      font-family: 'Newsreader', serif;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+    }
+
+    h2 {
+      font-size: 2.1rem;
+      margin: 2.4rem 0 1rem;
+      border-bottom: 2px solid #e6dcd0;
+      padding-bottom: 0.4rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      margin: 1.8rem 0 0.6rem;
+      font-weight: 500;
+      color: #4f3f33;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      color: #2f2a24;
+    }
+
+    a {
+      color: #7b5d48;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted #dacfc3;
+    }
+
+    a:hover {
+      color: #4d3424;
+      border-bottom: 1px solid #7b5d48;
+    }
+
+    /* header / brand */
+    .blog-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.8rem 0 1.2rem;
+      border-bottom: 3px solid #e0d3c5;
+      margin-bottom: 2.4rem;
+    }
+
+    .brand {
+      font-family: 'Newsreader', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      color: #3d2d1f;
+    }
+
+    .brand small {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: #7f6a58;
+      margin-left: 0.6rem;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-links a {
+      border-bottom: none;
+      color: #4d3e30;
+    }
+
+    .nav-links a:hover {
+      color: #9d7a60;
+      border-bottom: 2px solid #b29780;
+    }
+
+    /* hero */
+    .hero {
+      background: #efe8df;
+      padding: 2.8rem 2.8rem 2.4rem;
+      border-radius: 40px 12px 40px 12px;
+      margin: 1.2rem 0 2.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2.4rem;
+    }
+
+    .hero-content {
+      flex: 2;
+      min-width: 260px;
+    }
+
+    .hero-content h1 {
+      font-size: 2.6rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-content .sub {
+      font-size: 1.2rem;
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      color: #5b4a3a;
+    }
+
+    .hero-image {
+      flex: 1;
+      min-width: 160px;
+      border-radius: 32px 8px 32px 8px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.04);
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #dacfc3;
+    }
+
+    .featured-topics {
+      margin-top: 1.6rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.2rem;
+    }
+
+    .featured-topics span {
+      background: #fffcf8;
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #4f3a29;
+      border: 1px solid #dccfc1;
+    }
+
+    /* cards */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2.2rem 1.8rem;
+      margin: 2.2rem 0 1rem;
+    }
+
+    .card {
+      background: #fffffffa;
+      border-radius: 28px 8px 28px 8px;
+      padding: 1.6rem 1.8rem 2rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.02), 0 2px 4px rgba(0,0,0,0.02);
+      transition: all 0.15s;
+      border: 1px solid #eee7df;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      border-color: #cbbeae;
+      box-shadow: 0 12px 28px rgba(79, 62, 46, 0.04);
+    }
+
+    .card .cat-tag {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #9d8978;
+      margin-bottom: 0.4rem;
+      font-weight: 600;
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      margin: 0.2rem 0 0.6rem;
+      font-weight: 600;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #3f3730;
+      flex-grow: 1;
+    }
+
+    .card .meta {
+      font-size: 0.8rem;
+      color: #7b6b5c;
+      margin-top: 1rem;
+      border-top: 1px solid #eee5db;
+      padding-top: 0.8rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* featured article (larger) */
+    .featured-card {
+      grid-column: span 2;
+      display: flex;
+      flex-wrap: wrap;
+      background: #f4eee7;
+      border-radius: 40px 10px 40px 10px;
+      padding: 0;
+      border: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+    }
+
+    .featured-card .card-img {
+      flex: 1.2;
+      min-width: 160px;
+      background: #d6c9bb;
+      border-radius: 40px 0 0 10px;
+      overflow: hidden;
+    }
+
+    .featured-card .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .featured-card .card-body {
+      flex: 2;
+      padding: 1.8rem 2.2rem;
+    }
+
+    .featured-card .card-body h3 {
+      font-size: 1.8rem;
+    }
+
+    /* lists & checklists */
+    .checklist {
+      background: #f3ede6;
+      padding: 1.4rem 2rem;
+      border-radius: 30px 6px 30px 6px;
+      margin: 1.6rem 0;
+    }
+
+    .checklist li {
+      list-style-type: '✓ ';
+      padding-left: 0.6rem;
+      margin-bottom: 0.2rem;
+      color: #2f281f;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1.8rem 0;
+      border-radius: 20px 4px 20px 4px;
+      border: 1px solid #dacfc3;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+
+    th {
+      background: #ded3c6;
+      padding: 0.8rem 1rem;
+      text-align: left;
+      font-weight: 600;
+      color: #2f241c;
+    }
+
+    td {
+      padding: 0.8rem 1rem;
+      border-bottom: 1px solid #e8dfd4;
+    }
+
+    /* FAQ */
+    .faq-item {
+      margin: 1.6rem 0;
+      border-left: 4px solid #cbb8a6;
+      padding-left: 1.2rem;
+    }
+
+    .faq-item h4 {
+      font-family: 'Figtree', sans-serif;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #3f3125;
+    }
+
+    .faq-item p {
+      margin: 0.2rem 0 0.4rem;
+      color: #423a31;
+    }
+
+    /* newsletter */
+    .newsletter {
+      background: #e7ddd0;
+      padding: 2.8rem 2.4rem;
+      border-radius: 60px 12px 60px 12px;
+      margin: 3.2rem 0 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .newsletter h2 {
+      border: none;
+      margin: 0;
+      font-size: 2rem;
+      flex: 1;
+      min-width: 180px;
+    }
+
+    .newsletter form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      flex: 2;
+    }
+
+    .newsletter input {
+      padding: 0.8rem 1.2rem;
+      border: 1px solid #cbb7a4;
+      border-radius: 60px;
+      background: #fffcf8;
+      font-size: 0.95rem;
+      flex: 2 180px;
+    }
+
+    .newsletter button {
+      background: #3d2d1f;
+      border: none;
+      color: white;
+      padding: 0.8rem 2.2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: 0.1s;
+    }
+
+    .newsletter button:hover {
+      background: #251d15;
+    }
+
+    /* footer */
+    .footer {
+      border-top: 3px solid #dacfc3;
+      margin-top: 3.6rem;
+      padding: 2rem 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: #5f5042;
+    }
+
+    .footer a {
+      border-bottom: none;
+      color: #5f4f3d;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.8rem;
+    }
+
+    /* responsive */
+    @media (max-width: 700px) {
+      h1 { font-size: 2.2rem; }
+      .hero { padding: 1.8rem; }
+      .brand { font-size: 1.5rem; }
+      .nav-links { gap: 1rem; flex-wrap: wrap; }
+      .featured-card { grid-column: span 1; flex-direction: column; }
+      .featured-card .card-img { border-radius: 40px 40px 0 0; max-height: 200px; }
+      .container { padding: 0.8rem 0.2rem; }
+    }
+
+    /* utility spacing */
+    .mt-1 { margin-top: 0.8rem; }
+    .mt-2 { margin-top: 1.8rem; }
+    .mb-1 { margin-bottom: 1rem; }
+    .section-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #8d7a68;
+      margin-top: 2.4rem;
+      font-weight: 600;
+    }
+
+    hr {
+      border: none;
+      border-top: 2px dotted #d6c9bb;
+      margin: 2rem 0;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header -->
+  <header class="blog-header">
+    <div class="brand">Fernfield Baking Table <small></small></div>
+    <div class="nav-links">
+     <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Terms Of Privacy</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+					<li><a href="cookies.html">Cookies Policy</a></li>
+    </div>
+  </header>
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Flour, fire, and patience</h1>
+      <div class="sub">a recipe authority for the modern baker</div>
+      <p style="margin-top: 0.8rem;">Fernfield is an independent baking journal dedicated to the craft of slow fermentation, wholegrain milling, and the poetry of bread. We test every recipe 12+ times so you can bake with confidence.</p>
+      <div class="featured-topics">
+        <span>🧺 sourdough</span>
+        <span>🥖 hearth breads</span>
+        <span>🍞 wholegrain</span>
+        <span>🥐 laminated dough</span>
+        <span>🧈 enriched</span>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23d6c9bb'/%3E%3Ctext x='30' y='160' font-family='Figtree' font-size='24' fill='%233d2d1f'%3Ebread &amp; grain%3C/text%3E%3Ctext x='30' y='200' font-family='Figtree' font-size='18' fill='%235f4f3d'%3Efernfield hearth%3C/text%3E%3C/svg%3E"
+           alt="Fernfield hearth bread and grain" width="400" height="300" loading="lazy">
+    </div>
+  </section>
+
+  <!-- featured article (large) -->
+  <div class="section-label">✦ featured article</div>
+  <div class="card-grid" style="grid-template-columns: 1fr;">
+    <div class="featured-card">
+      <div class="card-img">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='280' viewBox='0 0 500 280'%3E%3Crect width='500' height='280' fill='%23b8a690'/%3E%3Ctext x='30' y='140' font-family='Newsreader' font-size='28' fill='%23fcf7f0'%3Ewholegrain%3C/text%3E%3Ctext x='30' y='180' font-family='Figtree' font-size='22' fill='%23fcf7f0'%3Eridge loaf%3C/text%3E%3C/svg%3E"
+             alt="wholegrain ridge loaf" loading="lazy">
+      </div>
+      <div class="card-body">
+        <span class="cat-tag">baking science · fermentation</span>
+        <h3>Wholegrain ridge loaf: a 48‑hour cold ferment</h3>
+        <p>This is the loaf that changed our kitchen. A high‑extraction wholegrain flour, 85% hydration, and a long, cool fermentation that builds deep caramel notes and a custardy crumb. We break down the autolyse, the coil folds, and the scoring pattern that gives it the signature “ridge”.</p>
+        <div class="meta"><span>📆 15 min read · advanced</span> <span>★ 4.9 (34)</span></div>
+        <a href="#" style="margin-top: 0.6rem; display: inline-block;">read full →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- beginner guides & expert resources (two cards) -->
+  <div class="section-label">📘 beginner guides</div>
+  <div class="card-grid">
+    <div class="card">
+      <span class="cat-tag">guide · sourdough</span>
+      <h3>Your first 100% wholegrain starter</h3>
+      <p>Ditch the white flour starter. We walk you through building a robust rye and wholewheat culture in 7 days, with a troubleshooting table and daily photos.</p>
+      <div class="meta"><span>📖 18 min</span> <span>beginner</span></div>
+    </div>
+    <div class="card">
+      <span class="cat-tag">guide · technique</span>
+      <h3>Baking with steam: the home oven setup</h3>
+      <p>Professional steam injection without a deck oven. Use a cast iron pan, lava rocks, and a spray bottle to get blistered, glossy crusts at home.</p>
+      <div class="meta"><span>📖 12 min</span> <span>intermediate</span></div>
+    </div>
+  </div>
+
+  <!-- expert resources -->
+  <div class="section-label">⚡ expert resources</div>
+  <div class="card-grid">
+    <div class="card">
+      <span class="cat-tag">deep dive · milling</span>
+      <h3>Freshly milled flour: extraction rates & performance</h3>
+      <p>We tested 5 home mills and 3 commercial stone mills. Understand ash content, falling number, and how to adjust hydration for fresh flour.</p>
+      <div class="meta"><span>📊 22 min</span> <span>expert</span></div>
+    </div>
+    <div class="card">
+      <span class="cat-tag">recipe · enriched</span>
+      <h3>Brioche feuilletée: laminated enriched dough</h3>
+      <p>A hybrid between brioche and croissant. Step‑by‑step for the butter block, turns, and proofing schedule. Includes a troubleshooting checklist.</p>
+      <div class="meta"><span>🧈 28 min</span> <span>advanced</span></div>
+    </div>
+  </div>
+
+  <!-- popular categories + trending -->
+  <div style="display: flex; flex-wrap: wrap; gap: 2rem 3rem; margin: 2.4rem 0;">
+    <div style="flex: 1;">
+      <h2 style="border-bottom: none; font-size: 1.4rem; margin: 0 0 0.6rem;">popular categories</h2>
+      <ul style="list-style: none; columns: 2 140px; gap: 0.2rem 1rem;">
+        <li>🍞 sourdough</li>
+        <li>🥖 hearth</li>
+        <li>🌾 wholegrain</li>
+        <li>🥐 laminated</li>
+        <li>🍪 cookies</li>
+        <li>🧁 enriched</li>
+      </ul>
+    </div>
+    <div style="flex: 1;">
+      <h2 style="border-bottom: none; font-size: 1.4rem; margin: 0 0 0.6rem;">trending topics</h2>
+      <ul style="list-style: none;">
+        <li>🔥 high‑hydration handling</li>
+        <li>🌡️ fermentation schedules</li>
+        <li>🧂 salt percentages</li>
+        <li>🔪 scoring patterns</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- latest articles grid (4) -->
+  <div class="section-label">📰 latest articles</div>
+  <div class="card-grid">
+    <div class="card"><span class="cat-tag">recipe</span><h3>Spelt & rye pan loaf</h3><p>50% whole spelt, 25% rye, and a touch of honey. A forgiving, high‑flavor loaf for everyday.</p><div class="meta">14 min · intermediate</div></div>
+    <div class="card"><span class="cat-tag">science</span><h3>Enzyme activity in whole grains</h3><p>Phytase, amylase, and protease — how they affect dough strength and flavor.</p><div class="meta">19 min · advanced</div></div>
+    <div class="card"><span class="cat-tag">guide</span><h3>Baking with discarded starter</h3><p>5 savory and sweet recipes that turn sourdough discard into gold.</p><div class="meta">10 min · all levels</div></div>
+    <div class="card"><span class="cat-tag">review</span><h3>Baking steels vs. stones</h3><p>We tested 6 surfaces: heat retention, conductivity, and oven spring.</p><div class="meta">16 min · equipment</div></div>
+  </div>
+
+  <!-- in-depth tutorial (full width) -->
+  <div class="section-label">🔬 in‑depth tutorial</div>
+  <div style="background: #f3ede6; border-radius: 40px 8px; padding: 2rem 2.2rem; margin: 1rem 0;">
+    <h3 style="margin-top: 0;">The 5‑stage sourdough build: from levain to loaf</h3>
+    <p style="font-size: 1rem;">A complete visual guide to the 5‑stage build: preferment, autolyse, mixing, bulk fermentation, shaping & proof. Includes a fermentation timeline table and common mistakes.</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Stage</th><th>Time</th><th>Key action</th></tr>
+        <tr><td>Levain</td><td>4‑6 h</td><td>rye starter + flour + water</td></tr>
+        <tr><td>Autolyse</td><td>45 min</td><td>flour + water, rest</td></tr>
+        <tr><td>Mixing</td><td>10 min</td><td>incorporate levain, salt</td></tr>
+        <tr><td>Bulk fermentation</td><td>3‑4 h</td><td>coil folds every 30 min</td></tr>
+        <tr><td>Final proof</td><td>12‑16 h</td><td>cold retard (fridge)</td></tr>
+      </table>
+    </div>
+    <div class="checklist">
+      <h4 style="font-family: 'Figtree', sans-serif; font-weight: 600; margin-bottom: 0.4rem;">✔ checklist for success</h4>
+      <ul style="list-style: none; columns: 2 180px;">
+        <li>✓ use filtered water</li>
+        <li>✓ flour temperature 22°C</li>
+        <li>✓ salt at 2.2%</li>
+        <li>✓ score at 45° angle</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- resource hub (mini) -->
+  <div style="background: #e6dbcf; border-radius: 60px 12px 60px 12px; padding: 1.6rem 2rem; margin: 2rem 0; display: flex; flex-wrap: wrap; gap: 1.6rem;">
+    <div><strong>📚 resource hub</strong> <span style="margin-left: 0.8rem;">flour calculators · fermentation charts · bakers’ percentages · glossary</span></div>
+    <div><a href="#" style="border-bottom: none; background: #2f241c; color: white; padding: 0.4rem 1.6rem; border-radius: 40px;">explore tools</a></div>
+  </div>
+
+  <!-- FAQ section -->
+  <h2>frequently asked questions</h2>
+  <div class="faq-item"><h4>What’s the best flour for sourdough?</h4><p>We recommend a high‑protein bread flour (12‑13%) or a fresh‑milled wholegrain. Each gives a different crumb – we cover both in our guide.</p></div>
+  <div class="faq-item"><h4>Why is my dough sticky and slack?</h4><p>Usually over‑fermentation or under‑developed gluten. Check your bulk fermentation time and strengthen with coil folds.</p></div>
+  <div class="faq-item"><h4>Can I bake without a Dutch oven?</h4><p>Yes – use a baking steel and a steam pan. We have a full tutorial on home oven steam setups.</p></div>
+
+  <!-- newsletter -->
+  <div class="newsletter">
+    <h2>📬 the fermental</h2>
+    <p style="flex: 1.5; min-width: 180px;">Weekly baking notes, recipe experiments, and grain insights. No fluff.</p>
+    <form>
+      <input type="email" placeholder="your email address" aria-label="email">
+      <button type="submit">subscribe</button>
+    </form>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Fernfield Baking Table · built for bakers</div>
+    <div class="footer-links">
+      <a href="#">about</a>
+      <a href="#">colophon</a>
+      <a href="#">contact</a>
+      <a href="#">privacy</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

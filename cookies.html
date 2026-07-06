@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fernfield · Cookies Policy</title>
+  <!-- fonts & minimal style (same as main) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #faf7f2;
+      color: #2a241e;
+      font-family: 'Figtree', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.2rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.8rem 0 3rem;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Newsreader', serif;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+    }
+
+    h2 {
+      font-size: 2.1rem;
+      margin: 2.4rem 0 1rem;
+      border-bottom: 2px solid #e6dcd0;
+      padding-bottom: 0.4rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      margin: 1.8rem 0 0.6rem;
+      font-weight: 500;
+      color: #4f3f33;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      color: #2f2a24;
+    }
+
+    a {
+      color: #7b5d48;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted #dacfc3;
+    }
+
+    a:hover {
+      color: #4d3424;
+      border-bottom: 1px solid #7b5d48;
+    }
+
+    /* header / brand */
+    .blog-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.8rem 0 1.2rem;
+      border-bottom: 3px solid #e0d3c5;
+      margin-bottom: 2.4rem;
+    }
+
+    .brand {
+      font-family: 'Newsreader', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      color: #3d2d1f;
+    }
+
+    .brand small {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: #7f6a58;
+      margin-left: 0.6rem;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-links a {
+      border-bottom: none;
+      color: #4d3e30;
+    }
+
+    .nav-links a:hover {
+      color: #9d7a60;
+      border-bottom: 2px solid #b29780;
+    }
+
+    .privacy-hero {
+      background: #efe8df;
+      padding: 2.8rem 2.8rem 2.4rem;
+      border-radius: 40px 12px 40px 12px;
+      margin: 1.2rem 0 2.4rem;
+    }
+
+    .privacy-hero h1 {
+      font-size: 2.6rem;
+      margin-bottom: 0.2rem;
+    }
+    .privacy-hero .sub {
+      font-size: 1.2rem;
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      color: #5b4a3a;
+    }
+
+    .policy-section {
+      background: #fffffffa;
+      border-radius: 28px 8px 28px 8px;
+      padding: 1.8rem 2rem 2.2rem;
+      margin: 1.8rem 0;
+      border: 1px solid #eee7df;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.02);
+    }
+
+    .policy-section h3 {
+      margin-top: 0;
+      font-size: 1.6rem;
+    }
+
+    .policy-section ul {
+      margin-left: 1.8rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .policy-section li {
+      margin-bottom: 0.4rem;
+    }
+
+    .highlight-box {
+      background: #f3ede6;
+      padding: 1.4rem 2rem;
+      border-radius: 30px 6px 30px 6px;
+      margin: 1.8rem 0;
+    }
+
+    .footer {
+      border-top: 3px solid #dacfc3;
+      margin-top: 3.6rem;
+      padding: 2rem 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: #5f5042;
+    }
+
+    .footer a {
+      border-bottom: none;
+      color: #5f4f3d;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.8rem;
+    }
+
+    @media (max-width: 700px) {
+      h1 { font-size: 2.2rem; }
+      .privacy-hero { padding: 1.8rem; }
+      .brand { font-size: 1.5rem; }
+      .nav-links { gap: 1rem; flex-wrap: wrap; }
+      .container { padding: 0.8rem 0.2rem; }
+    }
+
+    .section-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #8d7a68;
+      margin-top: 2.4rem;
+      font-weight: 600;
+    }
+
+    hr {
+      border: none;
+      border-top: 2px dotted #d6c9bb;
+      margin: 2rem 0;
+    }
+
+    /* extra for cookie table */
+    .cookie-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr 1fr;
+      gap: 0.6rem 1.2rem;
+      background: #f9f5ef;
+      border-radius: 24px 6px 24px 6px;
+      padding: 1.4rem 1.8rem;
+      margin: 1.2rem 0 1.8rem;
+      font-size: 0.95rem;
+    }
+    .cookie-grid .header {
+      font-weight: 600;
+      color: #3d2d1f;
+      border-bottom: 2px solid #d6c9bb;
+      padding-bottom: 0.3rem;
+    }
+    .cookie-grid .item {
+      padding: 0.2rem 0;
+    }
+    @media (max-width: 550px) {
+      .cookie-grid {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+      }
+      .cookie-grid .header {
+        display: none;
+      }
+      .cookie-grid .item::before {
+        content: attr(data-label) ": ";
+        font-weight: 600;
+        color: #4f3f33;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header (identical to main) -->
+  <header class="blog-header">
+    <div class="brand">Fernfield Baking Table <small></small></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </header>
+
+  <!-- cookies hero -->
+  <section class="privacy-hero">
+    <h1>🍪 Cookies Policy</h1>
+    <div class="sub">simple, transparent, and crumb‑free</div>
+    <p style="margin-top: 0.8rem; max-width: 700px;">We use cookies to keep the site running smoothly and to understand how bakers like you explore Fernfield. No surprises, no data mining — just a better experience for everyone.</p>
+    <p style="font-size: 0.95rem; margin-top: 0.2rem;"><span style="background: #fffcf8; padding: 0.2rem 1.2rem; border-radius: 40px; border: 1px solid #dccfc1;">📅 Last updated: April 2026</span></p>
+  </section>
+
+  <!-- main cookies content -->
+  <div class="policy-section">
+    <h3>🧾 What are cookies?</h3>
+    <p>Cookies are small text files placed on your device when you visit a website. They help the site remember your preferences, count visitors, and ensure basic functionality works as expected.</p>
+    <p>We use cookies sparingly — only the essentials and a touch of analytics to keep the oven running at the right temperature.</p>
+  </div>
+
+  <div class="policy-section">
+    <h3>📋 The cookies we use</h3>
+    <p>Here’s the full list of cookies you’ll find on Fernfield Baking Table. We keep it short and honest.</p>
+
+    <div class="cookie-grid">
+      <div class="header">Name</div>
+      <div class="header">Purpose</div>
+      <div class="header">Duration</div>
+
+      <div class="item" data-label="Name">fernfield_session</div>
+      <div class="item" data-label="Purpose">Essential — keeps you logged in / remembers your preferences (like dark mode or font size).</div>
+      <div class="item" data-label="Duration">Session</div>
+
+      <div class="item" data-label="Name">_ga_* (analytics)</div>
+      <div class="item" data-label="Purpose">Anonymized visit counter to understand which recipes are most popular.</div>
+      <div class="item" data-label="Duration">2 years</div>
+
+      <div class="item" data-label="Name">cookie_consent</div>
+      <div class="item" data-label="Purpose">Stores your cookie preference so we don’t bug you again.</div>
+      <div class="item" data-label="Duration">1 year</div>
+    </div>
+    <p style="font-size: 0.95rem; margin-top: 0.2rem;">We do <strong>not</strong> use advertising cookies, social media trackers, or cross‑site tracking. Your data stays with us (and we protect it like a prized starter).</p>
+  </div>
+
+  <div class="policy-section">
+    <h3>⚙️ How to manage cookies</h3>
+    <p>You can control and delete cookies at any time through your browser settings. Here’s how to do it in the most popular browsers:</p>
+    <ul>
+      <li><strong>Chrome:</strong> Settings → Privacy and security → Cookies and other site data.</li>
+      <li><strong>Firefox:</strong> Options → Privacy & Security → Cookies and Site Data.</li>
+      <li><strong>Safari:</strong> Preferences → Privacy → Manage Website Data.</li>
+      <li><strong>Edge:</strong> Settings → Cookies and site permissions.</li>
+    </ul>
+    <div class="highlight-box">
+      <p style="margin-bottom: 0;"><strong>🍞 Our stance:</strong> We believe in minimal cookies. Disabling non‑essential cookies won’t break the site — you’ll still be able to read all our recipes and articles.</p>
+    </div>
+  </div>
+
+  <div class="policy-section">
+    <h3>🛡️ Third‑party cookies</h3>
+    <p>We don’t embed third‑party content (like YouTube videos or social feeds) that would set their own cookies. The only exception is our simple analytics, which uses Google Analytics with anonymized IPs.</p>
+    <p>We never allow third‑party advertisers to place cookies on our site. You won’t see retargeting ads or mysterious tracking pixels.</p>
+  </div>
+
+  <div class="policy-section" style="background: #f9f5ef;">
+    <h3>📬 Your consent</h3>
+    <p>When you first visit Fernfield Baking Table, you’ll see a small banner asking for your consent to set non‑essential cookies. You can accept or decline — we respect your choice.</p>
+    <p>You can change your mind at any time by clearing your cookies or adjusting your browser settings. If you have questions, just <a href="contact.html">drop us a note</a>.</p>
+    <p style="margin-bottom: 0;"><span style="font-weight: 600;">👉 Effective date:</span> 1 April 2026</p>
+  </div>
+
+  <!-- quick contact note -->
+  <div style="background: #e7ddd0; padding: 1.6rem 2.4rem; border-radius: 60px 12px 60px 12px; margin: 2.8rem 0 2rem;">
+    <p style="margin-bottom: 0; font-weight: 500;">📮 Cookie questions? We’re here — <a href="contact.html">contact us</a> or email <a href="mailto:hello@fernfield.baking">hello@fernfield.baking</a>.</p>
+  </div>
+
+  <!-- newsletter (same as main) -->
+  <div class="newsletter" style="background: #efe8df; padding: 2.8rem 2.4rem; border-radius: 60px 12px 60px 12px; margin: 3.2rem 0 2rem; display: flex; flex-wrap: wrap; gap: 2rem; align-items: center;">
+    <h2 style="border: none; margin: 0; font-size: 2rem; flex: 1; min-width: 180px;">📬 the fermental</h2>
+    <p style="flex: 1.5; min-width: 180px;">Weekly baking notes, recipe experiments, and grain insights. No fluff.</p>
+    <form style="display: flex; flex-wrap: wrap; gap: 0.6rem; flex: 2;">
+      <input type="email" placeholder="your email address" aria-label="email" style="padding: 0.8rem 1.2rem; border: 1px solid #cbb7a4; border-radius: 60px; background: #fffcf8; font-size: 0.95rem; flex: 2 180px;">
+      <button type="submit" style="background: #3d2d1f; border: none; color: white; padding: 0.8rem 2.2rem; border-radius: 60px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">subscribe</button>
+    </form>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Fernfield Baking Table · built for bakers</div>
+    <div class="footer-links">
+      <a href="#">about</a>
+      <a href="#">colophon</a>
+      <a href="contact.html">contact</a>
+      <a href="#">privacy</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

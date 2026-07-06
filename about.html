@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About · Fernfield Baking Table</title>
+  <!-- fonts & minimal style -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #faf7f2;
+      color: #2a241e;
+      font-family: 'Figtree', sans-serif;
+      line-height: 1.7;
+      padding: 0 1.2rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.8rem 0 3rem;
+    }
+
+    /* unique typography */
+    h1, h2, h3, h4 {
+      font-family: 'Newsreader', serif;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+    }
+
+    h2 {
+      font-size: 2.1rem;
+      margin: 2.4rem 0 1rem;
+      border-bottom: 2px solid #e6dcd0;
+      padding-bottom: 0.4rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      margin: 1.8rem 0 0.6rem;
+      font-weight: 500;
+      color: #4f3f33;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      color: #2f2a24;
+    }
+
+    a {
+      color: #7b5d48;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted #dacfc3;
+    }
+
+    a:hover {
+      color: #4d3424;
+      border-bottom: 1px solid #7b5d48;
+    }
+
+    /* header / brand */
+    .blog-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.8rem 0 1.2rem;
+      border-bottom: 3px solid #e0d3c5;
+      margin-bottom: 2.4rem;
+    }
+
+    .brand {
+      font-family: 'Newsreader', serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      color: #3d2d1f;
+    }
+
+    .brand small {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: #7f6a58;
+      margin-left: 0.6rem;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-links a {
+      border-bottom: none;
+      color: #4d3e30;
+    }
+
+    .nav-links a:hover {
+      color: #9d7a60;
+      border-bottom: 2px solid #b29780;
+    }
+
+    /* about hero */
+    .about-hero {
+      background: #efe8df;
+      padding: 2.8rem 2.8rem 2.4rem;
+      border-radius: 40px 12px 40px 12px;
+      margin: 1.2rem 0 2.4rem;
+    }
+
+    .about-hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .about-hero .sub {
+      font-size: 1.2rem;
+      font-family: 'Newsreader', serif;
+      font-style: italic;
+      color: #5b4a3a;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem 2.5rem;
+      margin: 2rem 0;
+    }
+
+    .about-grid .card {
+      background: #fffffffa;
+      border-radius: 28px 8px 28px 8px;
+      padding: 1.6rem 1.8rem 2rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.02), 0 2px 4px rgba(0,0,0,0.02);
+      border: 1px solid #eee7df;
+    }
+
+    .about-grid .card h3 {
+      margin-top: 0;
+    }
+
+    .stat-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin: 2rem 0;
+      justify-content: center;
+    }
+
+    .stat-item {
+      background: #f3ede6;
+      padding: 0.8rem 1.8rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #3d2d1f;
+      border: 1px solid #dccfc1;
+    }
+
+    .stat-item span {
+      font-weight: 400;
+      color: #6f5b48;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1.8rem;
+      margin: 1.6rem 0;
+    }
+
+    .team-card {
+      background: #f9f4ef;
+      border-radius: 30px 8px 30px 8px;
+      padding: 1.4rem 1.4rem 1.8rem;
+      border: 1px solid #e6dbd0;
+      text-align: center;
+    }
+
+    .team-card .avatar {
+      font-size: 2.8rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .team-card h4 {
+      font-family: 'Figtree', sans-serif;
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 0.1rem;
+    }
+
+    .team-card .role {
+      font-size: 0.85rem;
+      color: #6f5b48;
+      font-weight: 500;
+    }
+
+    .timeline-list {
+      list-style: none;
+      margin: 1.2rem 0;
+    }
+
+    .timeline-list li {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid #e8dfd4;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .timeline-list .year {
+      font-weight: 600;
+      color: #4f3f33;
+      min-width: 70px;
+    }
+
+    .cta-box {
+      background: #e7ddd0;
+      padding: 2.4rem 2.4rem;
+      border-radius: 60px 12px 60px 12px;
+      margin: 2.4rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cta-box h2 {
+      border: none;
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    .cta-box .btn {
+      background: #3d2d1f;
+      border: none;
+      color: white;
+      padding: 0.8rem 2.2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: 0.1s;
+      text-decoration: none;
+      border-bottom: none;
+    }
+
+    .cta-box .btn:hover {
+      background: #251d15;
+      color: white;
+    }
+
+    .footer {
+      border-top: 3px solid #dacfc3;
+      margin-top: 3.6rem;
+      padding: 2rem 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: #5f5042;
+    }
+
+    .footer a {
+      border-bottom: none;
+      color: #5f4f3d;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.8rem;
+    }
+
+    @media (max-width: 700px) {
+      h1 { font-size: 2.2rem; }
+      .about-hero { padding: 1.8rem; }
+      .brand { font-size: 1.5rem; }
+      .nav-links { gap: 1rem; flex-wrap: wrap; }
+      .about-grid { grid-template-columns: 1fr; }
+      .container { padding: 0.8rem 0.2rem; }
+      .cta-box { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header -->
+  <header class="blog-header">
+    <div class="brand">Fernfield Baking Table <small>· about</small></div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </header>
+
+  <!-- about hero -->
+  <section class="about-hero">
+    <h1>About this table</h1>
+    <div class="sub">a community kitchen, a grain library, a slow‑baking manifesto</div>
+    <p style="margin-top: 1rem; max-width: 700px;">Fernfield was born from a simple belief: bread made with care, time, and whole ingredients can change the way we eat — and the way we live. We are bakers, millers, and writers who test every recipe until it sings.</p>
+    <div class="stat-list">
+      <div class="stat-item">📅 since 2018 <span>· 8 years</span></div>
+      <div class="stat-item">🧪 1,200+ <span>recipe tests</span></div>
+      <div class="stat-item">🌾 47 <span>grains & flours</span></div>
+      <div class="stat-item">📖 340 <span>articles & guides</span></div>
+    </div>
+  </section>
+
+  <!-- mission & values grid -->
+  <div class="about-grid">
+    <div class="card">
+      <h3>🌱 our mission</h3>
+      <p>To make wholegrain, slow‑fermented baking accessible, inspiring, and rigorously tested. We believe that great bread is a bridge between tradition and innovation — and that every baker deserves a reliable guide.</p>
+      <p>We work directly with small mills and farms to understand the grain from field to loaf.</p>
+    </div>
+    <div class="card">
+      <h3>🧭 what we stand for</h3>
+      <ul style="list-style: none; padding-left: 0;">
+        <li>✓ <strong>Transparency</strong> – every recipe includes baker’s percentages, hydration, and fermentation notes.</li>
+        <li>✓ <strong>Whole grain first</strong> – we champion the flavour and nutrition of freshly milled flour.</li>
+        <li>✓ <strong>Community</strong> – we answer every email and feature baker’s questions in our posts.</li>
+        <li>✓ <strong>No shortcuts</strong> – we test recipes at least 12 times before publishing.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- team -->
+  <h2>the team</h2>
+  <p style="max-width: 600px;">We are a small, passionate group of bakers, writers, and grain nerds. Based in the Cotswolds, but connected to bakers worldwide.</p>
+  <div class="team-grid">
+    <div class="team-card">
+      <div class="avatar">🧑‍🍳</div>
+      <h4>Mira Hargreaves</h4>
+      <div class="role">Founder & Head Baker</div>
+      <p style="font-size: 0.9rem; margin-top: 0.4rem;">Former pastry chef, now devoted to wholegrain fermentation.</p>
+    </div>
+    <div class="team-card">
+      <div class="avatar">🌾</div>
+      <h4>Elias Roth</h4>
+      <div class="role">Miller & Grain Specialist</div>
+      <p style="font-size: 0.9rem; margin-top: 0.4rem;">Runs the mill, sources heritage grains, and tests extraction rates.</p>
+    </div>
+    <div class="team-card">
+      <div class="avatar">📝</div>
+      <h4>Nadia Chen</h4>
+      <div class="role">Editor & Recipe Developer</div>
+      <p style="font-size: 0.9rem; margin-top: 0.4rem;">Turns bakers’ feedback into clear, repeatable methods.</p>
+    </div>
+    <div class="team-card">
+      <div class="avatar">🔬</div>
+      <h4>Dr. Samir Patel</h4>
+      <div class="role">Baking Science Advisor</div>
+      <p style="font-size: 0.9rem; margin-top: 0.4rem;">Food scientist, enzyme expert, and fermentation geek.</p>
+    </div>
+  </div>
+
+  <!-- timeline -->
+  <h2>our journey</h2>
+  <ul class="timeline-list">
+    <li><span class="year">2018</span> <span>First loaf baked in a tiny kitchen; Fernfield blog goes live.</span></li>
+    <li><span class="year">2019</span> <span>First community bake‑along: 200 bakers join from 15 countries.</span></li>
+    <li><span class="year">2020</span> <span>Launched the grain library — a comprehensive guide to 30+ grains.</span></li>
+    <li><span class="year">2022</span> <span>Opened a small test bakery and milling space in the Cotswolds.</span></li>
+    <li><span class="year">2024</span> <span>Published our first recipe book: “The Wholegrain Baker’s Companion”.</span></li>
+    <li><span class="year">2026</span> <span>We continue to bake, test, and share — now with 340+ free resources.</span></li>
+  </ul>
+
+  <!-- press & features (mini) -->
+  <div style="background: #f3ede6; border-radius: 40px 8px; padding: 1.6rem 2rem; margin: 2rem 0;">
+    <h3 style="margin-top: 0;">📰 featured in</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 1.6rem 2.4rem; font-weight: 500; color: #4f3f33;">
+      <span>🍞 Bake! Magazine</span>
+      <span>🌾 The Milling Journal</span>
+      <span>🥖 Ferment Quarterly</span>
+      <span>📖 The Art of Bread</span>
+    </div>
+  </div>
+
+  <!-- cta / newsletter -->
+  <div class="cta-box">
+    <h2>📬 join the fermental</h2>
+    <p style="margin: 0; flex: 1;">Weekly baking notes, recipes, and grain insights — no fluff.</p>
+    <a href="#" class="btn">subscribe</a>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Fernfield Baking Table · built for bakers</div>
+    <div class="footer-links">
+      <a href="about.html">about</a>
+      <a href="#">colophon</a>
+      <a href="contact.html">contact</a>
+      <a href="privacy.html">privacy</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
